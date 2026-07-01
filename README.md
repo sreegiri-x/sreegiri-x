@@ -82,19 +82,10 @@ Passionate about Cybersecurity, Linux Security, Open Source, and Building Practi
 
 ## 🚀 Projects
 
+### Keylogger
 ### 🔐 Linux Security Auditor
 
-A Python-based security auditing tool that performs:
 
-* System Information Auditing
-* User Privilege Analysis
-* SSH Security Checks
-* Firewall Auditing
-* SUID/SGID Enumeration
-* Authentication Log Analysis
-* Risk Scoring
-* JSON Report Export
-* HTML Report Generation
 
 ## 📜 Certifications
 
